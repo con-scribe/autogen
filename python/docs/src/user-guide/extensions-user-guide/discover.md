@@ -53,3 +53,4 @@ Find community samples and examples of how to use AutoGen
 <!-- - Name should link to the project page or repo
 - Package should link to the PyPi page
 - Description should be a brief description of the project. 1 short sentence is ideal. -->
+| [litwit](https://github.com/con-scribe/penny-press-mcp/tree/main/litwit-client) | [PyPi](https://pypi.org/project/litwit/) | Timestamping notary for written work and seller manifests (proof of existence): submit a SHA-256 hash, receive a tamper-evident, hash-chained receipt in a public append-only log. $0.05 via x402; verification free. |
